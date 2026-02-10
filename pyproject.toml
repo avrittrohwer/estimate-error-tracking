@@ -1,0 +1,11 @@
+[project]
+name = "estimate_error"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "marimo==0.17.6",
+]
+[tool.marimo.runtime]
+dotenv = [".env"]
